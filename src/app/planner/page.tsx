@@ -19,7 +19,6 @@ import {
   ArrowRight,
   Flame,
   Award,
-  Sparkles,
   ChevronRight,
   AlertCircle,
 } from "lucide-react";

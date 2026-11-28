@@ -6,8 +6,9 @@ import { useAuth } from "@/context/AuthContext";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { ProgressService, TaskService, ExamService, ContentService } from "@/services";
+import { ProgressService, TaskService, ExamService, ContentService, UserService } from "@/services";
 import { StudentChapterProgress, StudyTask, ExamRecord, Chapter, Subject } from "@/types";
+import { TargetRoadmap } from "@/components/dashboard/TargetRoadmap";
 import { getDaysRemaining } from "@/lib/utils";
 import {
   Calendar,
@@ -15,7 +16,6 @@ import {
   Clock,
   ArrowRight,
   Target,
-  Sparkles,
   Zap,
   TrendingUp,
   ShieldAlert,
@@ -49,7 +49,7 @@ function iconForSubject(subjectId: string) {
 }
 
 export default function StudentDashboardPage() {
-  const { user, studentProfile } = useAuth();
+  const { user, studentProfile, refreshProfile } = useAuth();
   const uid = user?.uid || "";
   const todayStr = new Date().toISOString().split("T")[0];
 
@@ -191,6 +191,11 @@ export default function StudentDashboardPage() {
     [subjects, selectedSubjectIds]
   );
 
+  const selectedChapters = useMemo(
+    () => chapters.filter((c) => selectedSubjectIds.includes(c.subjectId)),
+    [chapters, selectedSubjectIds]
+  );
+
   const totalChaptersAcrossSubjects = chapters.filter((c) =>
     selectedSubjectIds.includes(c.subjectId)
   ).length;
@@ -234,6 +239,17 @@ export default function StudentDashboardPage() {
       ...style,
     };
   });
+
+  const handleSaveTarget = async (value: number) => {
+    if (!studentProfile) {
+      throw new Error("Student profile is not ready yet.");
+    }
+    await UserService.saveStudentProfile({
+      ...studentProfile,
+      targetPercentage: value,
+    });
+    await refreshProfile();
+  };
 
   return (
     <div className="space-y-7 pb-10">
@@ -368,7 +384,19 @@ export default function StudentDashboardPage() {
         </Card>
       </div>
 
-      {/* 3. PROMINENT CBSE PYQ PAPERS, SYLLABUS & CHAPTER NOTES CARDS */}
+      {/* 3. TARGET SCORE ROADMAP */}
+      <TargetRoadmap
+        targetPercentage={studentProfile?.targetPercentage || 90}
+        boardExamDate={studentProfile?.boardExamDate}
+        dailyAvailableMinutes={studentProfile?.dailyAvailableMinutes || 120}
+        chapters={selectedChapters}
+        progressList={progressList}
+        subjects={visibleSubjects}
+        canSave={Boolean(studentProfile)}
+        onSaveTarget={handleSaveTarget}
+      />
+
+      {/* 4. PROMINENT CBSE PYQ PAPERS, SYLLABUS & CHAPTER NOTES CARDS */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         {/* PYQ Papers Card */}
         <div className="rounded-2xl border border-blue-200/80 bg-gradient-to-br from-blue-50/70 via-white to-blue-50/30 p-5 flex flex-col justify-between gap-3 shadow-xs">
@@ -467,7 +495,7 @@ export default function StudentDashboardPage() {
         </div>
       </div>
 
-      {/* 4. SUBJECT MASTERY GLANCE (Dual-Tone Cards) */}
+      {/* 5. SUBJECT MASTERY GLANCE (Dual-Tone Cards) */}
       <div>
         <div className="flex items-center justify-between mb-3.5">
           <div className="flex items-center gap-2">
@@ -515,7 +543,7 @@ export default function StudentDashboardPage() {
         </div>
       </div>
 
-      {/* 5. TODAY'S TASKS & QUICK SHORTCUTS */}
+      {/* 6. TODAY'S TASKS & QUICK SHORTCUTS */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Left: Today's Tasks */}
         <div className="lg:col-span-8 space-y-4">

@@ -7,7 +7,7 @@ import { useAuth } from "@/context/AuthContext";
 import { getFirebaseAuthErrorMessage } from "@/lib/firebase/auth";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import { AlertCircle, ArrowRight, ShieldCheck, CheckCircle2, Sparkles, BookOpen, Eye, EyeOff } from "lucide-react";
+import { AlertCircle, ArrowRight, ShieldCheck, CheckCircle2, BookOpen, Eye, EyeOff } from "lucide-react";
 import { Logo } from "@/components/ui/Logo";
 
 function RegisterForm() {
@@ -68,14 +68,6 @@ function RegisterForm() {
 
   return (
     <div className="w-full max-w-md">
-      {/* Top Reassurance Badge */}
-      <div className="flex items-center justify-center mb-6">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200/80 text-xs font-bold text-emerald-700 shadow-sm">
-          <Sparkles className="h-3.5 w-3.5 text-emerald-600" />
-          <span>CBSE Class 10 Board Candidate • Free Setup in 30s</span>
-        </div>
-      </div>
-
       {/* Brand & Title */}
       <div className="text-center mb-8">
         <Link href="/" className="inline-block hover:opacity-90 transition-opacity">

@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { Logo } from "@/components/ui/Logo";
-import { ShieldCheck, Sparkles, BookOpen, FileDown, Heart } from "lucide-react";
+import { ShieldCheck, BookOpen, FileDown, Heart } from "lucide-react";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
     <footer className="border-t border-slate-200/80 bg-white py-10 sm:py-14 text-slate-600">
-      <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Main Footer Grid: 2 columns on mobile, 4 on desktop */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-8 mb-10">
           {/* Brand & Purpose (Full width on mobile, 1 col on desktop) */}
@@ -97,11 +97,11 @@ export function Footer() {
           {/* Column 3: Student Pledge */}
           <div className="col-span-2 md:col-span-1 space-y-3">
             <h4 className="text-xs font-bold text-slate-900 uppercase tracking-wider flex items-center gap-1">
-              <Sparkles className="h-3.5 w-3.5 text-amber-500" />
+              <ShieldCheck className="h-3.5 w-3.5 text-amber-500" />
               <span>Student Pledge</span>
             </h4>
-            <div className="rounded-2xl border border-slate-200/80 bg-slate-50/70 p-3.5 space-y-2">
-              <p className="text-xs text-slate-600 leading-relaxed text-justify sm:text-left">
+            <div className="rounded-2xl border border-slate-200/80 bg-slate-50/70 p-4 space-y-2">
+              <p className="text-xs text-slate-600 leading-relaxed text-left">
                 Every resource on BoardPrep is 100% free for CBSE Class 10 candidates. No paywalls, no aggressive sales calls, no coaching center advertisements, and no tracking of personal student data.
               </p>
               <div className="text-[11px] font-bold text-blue-700 flex items-center gap-1 pt-0.5">

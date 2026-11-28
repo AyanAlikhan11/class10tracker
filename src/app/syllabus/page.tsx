@@ -25,7 +25,6 @@ import {
   Filter,
   Check,
   Clock,
-  Sparkles,
   ChevronDown,
   X,
   FileText,
@@ -386,7 +385,7 @@ export default function SyllabusTrackerPage() {
         <div className="flex items-center justify-between flex-wrap gap-2">
           <div className="flex items-center gap-2">
             <span className="flex h-6 w-6 items-center justify-center rounded-lg bg-blue-600 text-white text-xs font-bold shadow-xs">
-              ★
+              <BookOpen className="h-4 w-4" />
             </span>
             <h2 className="text-base sm:text-lg font-bold font-heading text-[#0F172A]">
               Official 2026–27 Syllabus & Comprehensive Key Notes
@@ -879,7 +878,7 @@ export default function SyllabusTrackerPage() {
                             <span>•</span>
                             <span>~{v.durationMinutes} mins</span>
                             {v.isOneShot && (
-                              <span className="text-[10px] font-bold text-rose-700 bg-rose-100 px-1.5 py-0.2 rounded">
+                              <span className="text-[10px] font-bold text-rose-700 bg-rose-100 px-1.5 py-0.5 rounded">
                                 One Shot
                               </span>
                             )}

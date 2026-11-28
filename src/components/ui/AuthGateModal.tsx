@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { X, Lock, CheckCircle2, ArrowRight, ShieldCheck, Sparkles } from "lucide-react";
+import { X, Lock, CheckCircle2, ArrowRight, ShieldCheck } from "lucide-react";
 import { Logo } from "@/components/ui/Logo";
 
 interface AuthGateModalProps {
@@ -52,7 +52,7 @@ export function AuthGateModal({
           </div>
 
           <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#2563EB] bg-[#EFF6FF] border border-[#2563EB]/20 px-3 py-1 rounded-full mb-2">
-            <Sparkles className="h-3.5 w-3.5" /> 100% Free Student Resource
+            100% Free Student Resource
           </span>
 
           <h3 className="font-heading text-2xl font-black text-[#0F172A] tracking-tight mt-1">

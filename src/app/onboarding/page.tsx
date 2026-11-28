@@ -18,7 +18,6 @@ import {
   Target,
   ArrowRight,
   ArrowLeft,
-  Sparkles,
   Calculator,
   Atom,
   Globe,
@@ -138,7 +137,7 @@ export default function OnboardingPage() {
         {step === 1 && (
           <Card className="p-8 text-center space-y-6">
             <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-[#EBF2FD] text-[#3978E8]">
-              <Sparkles className="h-8 w-8" />
+              <BookOpen className="h-8 w-8" />
             </div>
             <div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-[#243247]">

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { LogIn, Menu, X, FileDown, LayoutDashboard, Play, Brain, Sparkles } from "lucide-react";
+import { LogIn, Menu, X, FileDown, LayoutDashboard, Play, Brain } from "lucide-react";
 import React, { useState } from "react";
 import { Logo } from "@/components/ui/Logo";
 import { useAuth } from "@/context/AuthContext";
@@ -32,7 +32,7 @@ export function Navbar() {
             className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full hover:text-blue-600 hover:bg-rose-50/70 transition-all"
           >
             <span>Notes & Videos</span>
-            <span className="text-[9px] bg-rose-50 text-rose-600 border border-rose-200/80 px-1.5 py-0.2 rounded-full font-extrabold tracking-wider">
+            <span className="text-[9px] bg-rose-50 text-rose-600 border border-rose-200/80 px-1.5 py-0.5 rounded-full font-extrabold tracking-wider">
               NEW
             </span>
           </Link>
@@ -43,7 +43,7 @@ export function Navbar() {
           >
             <FileDown className="h-3.5 w-3.5 text-blue-600" />
             <span>CBSE PDFs</span>
-            <span className="text-[9px] bg-blue-50 text-blue-700 border border-blue-200/80 px-1.5 py-0.2 rounded-full font-extrabold tracking-wider">
+            <span className="text-[9px] bg-blue-50 text-blue-700 border border-blue-200/80 px-1.5 py-0.5 rounded-full font-extrabold tracking-wider">
               12 NEW
             </span>
           </Link>
@@ -54,7 +54,7 @@ export function Navbar() {
           >
             <Brain className="h-3.5 w-3.5 text-violet-600" />
             <span>Brain Sprint</span>
-            <span className="text-[9px] bg-violet-50 text-violet-700 border border-violet-200/80 px-1.5 py-0.2 rounded-full font-extrabold tracking-wider">
+            <span className="text-[9px] bg-violet-50 text-violet-700 border border-violet-200/80 px-1.5 py-0.5 rounded-full font-extrabold tracking-wider">
               QUIZ
             </span>
           </Link>
@@ -133,39 +133,39 @@ export function Navbar() {
           <Link
             href="/syllabus"
             onClick={() => setMobileMenuOpen(false)}
-            className="block text-xs font-bold text-slate-800 hover:text-blue-600 py-1.5 border-b border-slate-100 flex items-center justify-between"
+            className="text-xs font-bold text-slate-800 hover:text-blue-600 py-2 border-b border-slate-100 flex items-center justify-between gap-2"
           >
             <span className="flex items-center gap-2">
               <Play className="h-3.5 w-3.5 text-rose-600 fill-rose-600" />
               Chapter Notes & Videos
             </span>
-            <span className="text-[9px] bg-rose-50 text-rose-600 border border-rose-200 px-1.5 py-0.2 rounded-full font-black">
+            <span className="text-[9px] bg-rose-50 text-rose-600 border border-rose-200 px-1.5 py-0.5 rounded-full font-black">
               NEW
             </span>
           </Link>
           <Link
             href="/sprint"
             onClick={() => setMobileMenuOpen(false)}
-            className="block text-xs font-bold text-blue-600 py-1.5 border-b border-slate-100 flex items-center justify-between"
+            className="text-xs font-bold text-blue-600 py-2 border-b border-slate-100 flex items-center justify-between gap-2"
           >
             <span className="flex items-center gap-2">
               <FileDown className="h-3.5 w-3.5 text-blue-600" />
               Official CBSE PDFs
             </span>
-            <span className="text-[9px] bg-blue-50 text-blue-700 px-1.5 py-0.2 rounded-full font-black border border-blue-200">
+            <span className="text-[9px] bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded-full font-black border border-blue-200">
               {user ? "FREE" : "FREE • LOGIN"}
             </span>
           </Link>
           <Link
             href="/games"
             onClick={() => setMobileMenuOpen(false)}
-            className="flex items-center justify-between text-xs font-bold text-slate-800 hover:text-blue-600 py-1.5 border-b border-slate-100"
+            className="flex items-center justify-between gap-2 text-xs font-bold text-slate-800 hover:text-blue-600 py-2 border-b border-slate-100"
           >
             <span className="flex items-center gap-2">
               <Brain className="h-3.5 w-3.5 text-violet-600" />
               Brain Sprint Game
             </span>
-            <span className="text-[9px] bg-violet-50 text-violet-700 border border-violet-200 px-1.5 py-0.2 rounded-full font-black">
+            <span className="text-[9px] bg-violet-50 text-violet-700 border border-violet-200 px-1.5 py-0.5 rounded-full font-black">
               QUIZ
             </span>
           </Link>

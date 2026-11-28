@@ -14,7 +14,6 @@ import {
   BookOpen,
   CheckCircle2,
   Calendar,
-  Sparkles,
   ArrowRight,
   TrendingUp,
   Target,
@@ -101,13 +100,10 @@ export default function LandingPage() {
 
       <main className="flex-1">
         {/* HERO SECTION */}
-        <section className="relative overflow-hidden pt-8 pb-12 sm:pt-14 sm:pb-18 md:pt-20 md:pb-24 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-[#EFF6FF] via-[#FFFFFF] to-[#ECFDF5]">
+        <section className="relative overflow-hidden pt-8 pb-12 sm:pt-14 sm:pb-16 md:pt-20 md:pb-24 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-[#EFF6FF] via-[#FFFFFF] to-[#ECFDF5]">
           <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 text-center flex flex-col items-center">
             {/* Top Product Pill */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#2563EB]/20 bg-white px-3.5 py-1.5 text-xs font-bold text-[#2563EB] shadow-xs mb-5 sm:mb-6 hover:scale-105 transition-transform">
-              <span className="flex h-4 w-4 items-center justify-center rounded-full bg-gradient-to-r from-[#2563EB] to-[#10B981] text-white text-[9px]">
-                ✦
-              </span>
+            <div className="inline-flex flex-wrap items-center justify-center gap-2 rounded-full border border-[#2563EB]/20 bg-white px-4 py-1.5 text-xs font-bold text-[#2563EB] shadow-xs mb-5 sm:mb-6">
               <span>Student-First CBSE Class 10 Companion</span>
               <span className="bg-[#2563EB] text-white text-[9px] uppercase font-black px-2 py-0.5 rounded-full">
                 2026–27
@@ -121,7 +117,7 @@ export default function LandingPage() {
             </h1>
 
             {/* Hero Subtitle in Classic Academic Typography */}
-            <p className="font-classic text-sm sm:text-lg md:text-xl text-[#475569] max-w-2xl leading-relaxed mt-4 sm:mt-6 mb-6 sm:mb-8 font-normal text-justify sm:text-center px-2">
+            <p className="font-classic text-sm sm:text-lg md:text-xl text-[#475569] max-w-2xl leading-relaxed mt-4 sm:mt-6 mb-6 sm:mb-8 font-normal text-center px-2">
               Know what to study, track your progress, and prepare for your boards one small step at a time. One day at a time. One chapter at a time. Your boards. Your pace. Your progress.
             </p>
 
@@ -146,19 +142,19 @@ export default function LandingPage() {
 
             {/* Product Value Metrics Grid */}
             <div className="mt-8 sm:mt-12 grid grid-cols-2 sm:grid-cols-4 w-full max-w-2xl rounded-2xl border border-slate-200/80 bg-white shadow-xs overflow-hidden">
-              <div className="p-3.5 sm:p-5 border-r border-b sm:border-b-0 border-slate-100 text-center">
+              <div className="p-4 sm:p-5 border-r border-b sm:border-b-0 border-slate-100 text-center">
                 <div className="font-heading text-2xl sm:text-3xl font-black text-[#2563EB]">3</div>
                 <div className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#64748B] mt-0.5">Daily Tasks Max</div>
               </div>
-              <div className="p-3.5 sm:p-5 sm:border-r border-b sm:border-b-0 border-slate-100 text-center">
+              <div className="p-4 sm:p-5 sm:border-r border-b sm:border-b-0 border-slate-100 text-center">
                 <div className="font-heading text-2xl sm:text-3xl font-black text-[#F59E0B]">15m</div>
                 <div className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#64748B] mt-0.5">Rescue Mode</div>
               </div>
-              <div className="p-3.5 sm:p-5 border-r border-slate-100 text-center">
+              <div className="p-4 sm:p-5 border-r border-slate-100 text-center">
                 <div className="font-heading text-2xl sm:text-3xl font-black text-[#10B981]">4</div>
                 <div className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#64748B] mt-0.5">Chapter Milestones</div>
               </div>
-              <div className="p-3.5 sm:p-5 text-center">
+              <div className="p-4 sm:p-5 text-center">
                 <div className="font-heading text-2xl sm:text-3xl font-black text-[#0F172A]">Zero</div>
                 <div className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#64748B] mt-0.5">Distractions or Ads</div>
               </div>
@@ -185,16 +181,16 @@ export default function LandingPage() {
         </div>
 
         {/* THE THREE CORE QUESTIONS (Live Student Experience Mockup) */}
-        <section id="questions" className="py-10 sm:py-16 md:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section id="questions" className="py-12 sm:py-16 md:py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-12 px-2">
             <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#2563EB] bg-[#EFF6FF] border border-[#2563EB]/20 px-3 py-1 rounded-full mb-2.5">
-              ✦ The 5-Second Test
+              The 5-Second Test
             </span>
             <h2 className="font-heading text-2xl sm:text-4xl lg:text-5xl font-black text-[#0F172A] tracking-tight">
               Open the app. Know immediately:<br />
               <span className="text-[#2563EB]">What to do next.</span>
             </h2>
-            <p className="font-classic text-xs sm:text-sm md:text-base text-[#64748B] mt-2.5 text-justify sm:text-center leading-relaxed">
+            <p className="font-classic text-xs sm:text-sm md:text-base text-[#64748B] mt-2.5 text-center leading-relaxed">
               Students do not need complicated corporate analytics. They need clear answers to three simple questions:
             </p>
           </div>
@@ -218,7 +214,7 @@ export default function LandingPage() {
             {/* 3 Core Questions Grid */}
             <div className="p-4 sm:p-6 md:p-8 grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
               {/* Question 1 */}
-              <div className="rounded-2xl border border-l-4 border-l-[#2563EB] border-slate-200 p-4 sm:p-5 bg-[#F8FAFC] flex flex-col justify-between hover:shadow-xs transition-shadow">
+              <div className="rounded-2xl border border-l-4 border-l-[#2563EB] border-slate-200 p-5 sm:p-6 bg-[#F8FAFC] flex flex-col justify-between hover:shadow-xs transition-shadow">
                 <div>
                   <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#2563EB]">
                     Question 1
@@ -232,7 +228,7 @@ export default function LandingPage() {
                   <div className="h-2 w-full rounded-full bg-slate-200 mt-2.5 overflow-hidden">
                     <div className="h-full bg-[#2563EB] rounded-full w-[68%]" />
                   </div>
-                  <p className="text-xs text-[#64748B] mt-2.5 leading-relaxed text-justify sm:text-left">
+                  <p className="text-xs text-[#64748B] mt-2.5 leading-relaxed text-left">
                     26 of 38 chapters completed across Mathematics, Science, and Social Science.
                   </p>
                 </div>
@@ -243,7 +239,7 @@ export default function LandingPage() {
               </div>
 
               {/* Question 2 */}
-              <div className="rounded-2xl border border-l-4 border-l-[#10B981] border-slate-200 p-4 sm:p-5 bg-[#F8FAFC] flex flex-col justify-between hover:shadow-xs transition-shadow">
+              <div className="rounded-2xl border border-l-4 border-l-[#10B981] border-slate-200 p-5 sm:p-6 bg-[#F8FAFC] flex flex-col justify-between hover:shadow-xs transition-shadow">
                 <div>
                   <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#10B981]">
                     Question 2
@@ -270,7 +266,7 @@ export default function LandingPage() {
               </div>
 
               {/* Question 3 */}
-              <div className="rounded-2xl border border-l-4 border-l-[#F59E0B] border-slate-200 p-4 sm:p-5 bg-gradient-to-br from-[#F8FAFC] to-[#FEF3C7]/20 flex flex-col justify-between hover:shadow-xs transition-shadow">
+              <div className="rounded-2xl border border-l-4 border-l-[#F59E0B] border-slate-200 p-5 sm:p-6 bg-gradient-to-br from-[#F8FAFC] to-[#FEF3C7]/20 flex flex-col justify-between hover:shadow-xs transition-shadow">
                 <div>
                   <span className="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#D97706]">
                     Question 3
@@ -278,7 +274,7 @@ export default function LandingPage() {
                   <h3 className="text-base sm:text-lg font-bold text-[#0F172A] mt-1 mb-2 font-heading">
                     What should I do next?
                   </h3>
-                  <p className="text-xs text-[#64748B] leading-relaxed text-justify sm:text-left">
+                  <p className="text-xs text-[#64748B] leading-relaxed text-left">
                     Tired or short on time this evening? Switch to <strong>15-Minute Rescue Mode</strong>: 1 high-yield concept review that preserves your streak.
                   </p>
                 </div>
@@ -294,11 +290,11 @@ export default function LandingPage() {
         </section>
 
         {/* CURRICULUM COVERAGE (All Class 10 Subjects) */}
-        <section className="py-10 sm:py-14 bg-white border-y border-slate-200/70">
+        <section className="py-12 sm:py-16 bg-white border-y border-slate-200/70">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-10 px-2">
               <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#2563EB] bg-[#EFF6FF] border border-[#2563EB]/20 px-3 py-1 rounded-full mb-2">
-                ✦ Curriculum Coverage
+                Curriculum Coverage
               </span>
               <h2 className="font-heading text-2xl sm:text-3xl font-black text-[#0F172A]">
                 Official CBSE Class 10 Subjects Mapped
@@ -348,7 +344,7 @@ export default function LandingPage() {
                 return (
                   <div
                     key={i}
-                    className="p-4 sm:p-5 rounded-2xl border border-slate-200 bg-white hover:border-[#2563EB] hover:shadow-xs transition-all group"
+                    className="p-5 sm:p-6 rounded-2xl border border-slate-200 bg-white hover:border-[#2563EB] hover:shadow-xs transition-all group"
                   >
                     <div className="flex items-center justify-between mb-2.5">
                       <div className={`p-2 rounded-xl border ${sub.color}`}>
@@ -379,17 +375,17 @@ export default function LandingPage() {
         </section>
 
         {/* CHAPTER NOTES & YOUTUBE VIDEO LESSONS SHOWCASE */}
-        <section id="chapter-resources" className="py-10 sm:py-16 bg-white border-b border-slate-200/80">
+        <section id="chapter-resources" className="py-12 sm:py-16 bg-white border-b border-slate-200/80">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-10 gap-4">
               <div>
                 <span className="inline-block text-xs font-bold uppercase tracking-wider text-rose-700 bg-rose-50 border border-rose-200 px-3 py-1 rounded-full mb-2">
-                  ✦ One-Shot Videos + Formula Sheets
+                  One-Shot Videos + Formula Sheets
                 </span>
                 <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-black text-[#0F172A] tracking-tight">
                   Chapter Notes PDFs & YouTube Concept Lessons
                 </h2>
-                <p className="font-classic text-xs sm:text-sm md:text-base text-[#64748B] mt-1 max-w-2xl text-justify sm:text-left leading-relaxed">
+                <p className="font-classic text-xs sm:text-sm md:text-base text-[#64748B] mt-1 max-w-2xl text-left leading-relaxed">
                   Watch top-rated Class 10 board concept video lessons without distraction and download comprehensive chapter revision notes PDFs with key formulas.
                 </p>
               </div>
@@ -447,7 +443,7 @@ export default function LandingPage() {
               ].map((item, idx) => (
                 <div
                   key={idx}
-                  className="rounded-2xl border border-slate-200/90 p-4 sm:p-5 flex flex-col justify-between hover:shadow-xs transition-all hover:border-blue-400 bg-white"
+                  className="rounded-2xl border border-slate-200/90 p-5 sm:p-6 flex flex-col justify-between hover:shadow-xs transition-all hover:border-blue-400 bg-white"
                 >
                   <div>
                     <div className="flex items-center justify-between mb-2">
@@ -521,17 +517,17 @@ export default function LandingPage() {
         </section>
 
         {/* OFFICIAL CBSE CLASS 10 PDF PAPERS SHOWCASE */}
-        <section id="pyq-papers" className="py-10 sm:py-16 bg-[#F8FAFC] border-b border-slate-200/80">
+        <section id="pyq-papers" className="py-12 sm:py-16 bg-[#F8FAFC] border-b border-slate-200/80">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-10 gap-4">
               <div>
                 <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#2563EB] bg-[#EFF6FF] border border-[#2563EB]/20 px-3 py-1 rounded-full mb-2">
-                  ✦ Session 2026–2027 Study Material & PYQs
+                  Session 2026–2027 Study Material & PYQs
                 </span>
                 <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-black text-[#0F172A] tracking-tight">
                   2026–27 Practice Papers, PYQs & Question Banks
                 </h2>
-                <p className="font-classic text-xs sm:text-sm md:text-base text-[#64748B] mt-1 text-justify sm:text-left leading-relaxed">
+                <p className="font-classic text-xs sm:text-sm md:text-base text-[#64748B] mt-1 text-left leading-relaxed">
                   Access NCERT24 model practice papers, competency question banks, and CBSE board sample question papers with step-by-step marking schemes. Free for registered students.
                 </p>
               </div>
@@ -545,7 +541,7 @@ export default function LandingPage() {
             </div>
 
             {/* 2026-27 Official Syllabus & Key Notes Highlight Banner */}
-            <div className="mb-6 rounded-2xl border border-emerald-200 bg-gradient-to-r from-emerald-50/80 via-white to-blue-50/50 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xs">
+            <div className="mb-6 rounded-2xl border border-emerald-200 bg-gradient-to-r from-emerald-50/80 via-white to-blue-50/50 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xs">
               <div className="flex items-start sm:items-center gap-3">
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-emerald-600 text-white shadow-xs">
                   <BookOpen className="h-5 w-5" />
@@ -559,7 +555,7 @@ export default function LandingPage() {
                       Official CBSE Syllabus & Comprehensive Key Notes (12 PDFs)
                     </h3>
                   </div>
-                  <p className="text-xs text-slate-600 mt-1 leading-relaxed text-justify sm:text-left">
+                  <p className="text-xs text-slate-600 mt-1 leading-relaxed text-left">
                     Official board curriculum documents for Maths, Science, Social Science, English & Hindi, plus detailed chapter-wise formula and short notes PDFs.
                   </p>
                 </div>
@@ -586,7 +582,7 @@ export default function LandingPage() {
               <div className="mb-6 p-3.5 rounded-2xl border border-blue-200 bg-blue-50/70 text-xs text-blue-900 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div className="flex items-start sm:items-center gap-2">
                   <Lock className="h-4 w-4 text-[#2563EB] shrink-0 mt-0.5 sm:mt-0" />
-                  <span className="text-justify sm:text-left leading-relaxed">
+                  <span className="text-left leading-relaxed">
                     <strong>Free Student Access:</strong> Sign in with your student account to read in-browser or download full 2026-2027 practice papers, NCERT24 question banks, and official CBSE PDFs.
                   </span>
                 </div>
@@ -646,7 +642,7 @@ export default function LandingPage() {
               ].map((p, idx) => (
                 <div
                   key={idx}
-                  className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 flex flex-col justify-between hover:shadow-xs hover:border-[#2563EB] transition-all group"
+                  className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 flex flex-col justify-between hover:shadow-xs hover:border-[#2563EB] transition-all group"
                 >
                   <div className="space-y-2">
                     <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full inline-block ${p.badgeColor}`}>
@@ -694,15 +690,15 @@ export default function LandingPage() {
         </section>
 
         {/* HOW IT WORKS (The 4 Step Journey) */}
-        <section id="how" className="py-10 sm:py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section id="how" className="py-12 sm:py-16 md:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-14 px-2">
             <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#2563EB] bg-[#EFF6FF] border border-[#2563EB]/20 px-3 py-1 rounded-full mb-2.5">
-              ✦ The Method
+              The Method
             </span>
             <h2 className="font-heading text-2xl sm:text-4xl lg:text-5xl font-black text-[#0F172A] tracking-tight">
               How BoardPrep Works
             </h2>
-            <p className="font-classic text-xs sm:text-sm md:text-base text-[#64748B] mt-2 text-justify sm:text-center leading-relaxed">
+            <p className="font-classic text-xs sm:text-sm md:text-base text-[#64748B] mt-2 text-center leading-relaxed">
               Four clear steps designed around how high-scoring board students prepare.
             </p>
           </div>
@@ -744,7 +740,7 @@ export default function LandingPage() {
                 <h3 className="text-sm sm:text-base font-bold text-[#0F172A] mb-1.5 font-heading">
                   {step.title}
                 </h3>
-                <p className="text-xs text-[#64748B] leading-relaxed text-justify sm:text-center">
+                <p className="text-xs text-[#64748B] leading-relaxed text-center">
                   {step.desc}
                 </p>
               </div>
@@ -753,10 +749,10 @@ export default function LandingPage() {
         </section>
 
         {/* FEATURES GRID */}
-        <section id="features" className="py-10 sm:py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section id="features" className="py-12 sm:py-16 md:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-14 px-2">
             <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#10B981] bg-[#ECFDF5] border border-[#10B981]/20 px-3 py-1 rounded-full mb-2.5">
-              ✦ Core Modules
+              Core Modules
             </span>
             <h2 className="font-heading text-2xl sm:text-4xl lg:text-5xl font-black text-[#0F172A] tracking-tight">
               Everything you need,<br />
@@ -773,7 +769,7 @@ export default function LandingPage() {
               <h3 className="text-lg sm:text-xl font-bold text-[#0F172A] mb-2 font-heading">
                 Dynamic Syllabus Tracker
               </h3>
-              <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed mb-3 text-justify sm:text-left">
+              <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed mb-3 text-left">
                 Break large textbooks into 4 tangible stages: Not Started, NCERT Read, PYQs Solved, and Mastered.
               </p>
               <span className="text-xs font-bold text-[#2563EB]">
@@ -789,7 +785,7 @@ export default function LandingPage() {
               <h3 className="text-lg sm:text-xl font-bold text-[#0F172A] mb-2 font-heading">
                 15-Minute Rescue Mode
               </h3>
-              <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed mb-3 text-justify sm:text-left">
+              <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed mb-3 text-left">
                 Low energy evening? Reduce your daily workload to 1 short high-yield formula review that preserves your streak.
               </p>
               <span className="text-xs font-bold text-[#D97706]">
@@ -805,7 +801,7 @@ export default function LandingPage() {
               <h3 className="text-lg sm:text-xl font-bold text-[#0F172A] mb-2 font-heading">
                 Board Sprint & PYQs
               </h3>
-              <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed mb-3 text-justify sm:text-left">
+              <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed mb-3 text-left">
                 Activates 90 days before your exams. Filter previous year board questions by subject, chapter, marks, and question type.
               </p>
               <span className="text-xs font-bold text-[#10B981]">
@@ -819,12 +815,12 @@ export default function LandingPage() {
         <section className="py-14 sm:py-20 bg-gradient-to-br from-[#2563EB] via-[#1D4ED8] to-[#0F172A] text-white">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center space-y-4 sm:space-y-5">
             <span className="inline-block text-[11px] font-bold uppercase tracking-widest text-[#93C5FD] bg-white/10 px-3.5 py-1 rounded-full">
-              ✦ ACADEMIC PRINCIPLE
+              ACADEMIC PRINCIPLE
             </span>
             <h2 className="font-classic text-2xl sm:text-4xl lg:text-5xl font-normal italic tracking-tight leading-snug">
               &ldquo;Consistency beats last-minute panic every single time.&rdquo;
             </h2>
-            <p className="font-classic text-xs sm:text-base md:text-lg text-blue-100/90 max-w-2xl mx-auto leading-relaxed text-justify sm:text-center px-2">
+            <p className="font-classic text-xs sm:text-base md:text-lg text-blue-100/90 max-w-2xl mx-auto leading-relaxed text-center px-2">
               You do not need to study 10 hours a day to score 90%+ in Class 10 boards. You only need to finish one topic today, solve 3 questions, and never let doubts linger.
             </p>
             <div className="pt-2 sm:pt-4">
@@ -840,10 +836,10 @@ export default function LandingPage() {
         </section>
 
         {/* FAQ SECTION */}
-        <section id="faq" className="py-10 sm:py-16 md:py-24 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section id="faq" className="py-12 sm:py-16 md:py-20 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-8 sm:mb-12 px-2">
             <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#2563EB] bg-[#EFF6FF] border border-[#2563EB]/20 px-3 py-1 rounded-full mb-2.5">
-              ✦ Common Questions
+              Common Questions
             </span>
             <h2 className="font-heading text-2xl sm:text-4xl font-black text-[#0F172A] tracking-tight">
               Frequently Asked Questions
@@ -875,13 +871,13 @@ export default function LandingPage() {
             ].map((faq, idx) => (
               <div
                 key={idx}
-                className="rounded-2xl border border-slate-200/90 p-4 sm:p-5 bg-white shadow-2xs"
+                className="rounded-2xl border border-slate-200/90 p-5 sm:p-6 bg-white shadow-2xs"
               >
                 <h3 className="text-sm sm:text-base font-bold text-[#0F172A] mb-1.5 flex items-center gap-2 font-heading">
                   <HelpCircle className="h-4 w-4 text-[#2563EB] shrink-0" />
                   {faq.q}
                 </h3>
-                <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed pl-6 text-justify sm:text-left">
+                <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed pl-6 text-left">
                   {faq.a}
                 </p>
               </div>
@@ -898,13 +894,13 @@ export default function LandingPage() {
 
             <div className="relative z-10 max-w-xl mx-auto space-y-3.5">
               <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-blue-200 bg-white/10 px-3.5 py-1 rounded-full">
-                ✦ Your Boards. Your Pace. Your Progress.
+                Your Boards. Your Pace. Your Progress.
               </span>
               <h2 className="font-heading text-2xl sm:text-4xl md:text-5xl font-black leading-tight">
                 Ready to take control of<br />
                 <span className="text-[#60A5FA]">your board preparation?</span>
               </h2>
-              <p className="font-classic text-xs sm:text-base text-slate-300 max-w-md mx-auto leading-relaxed text-justify sm:text-center">
+              <p className="font-classic text-xs sm:text-base text-slate-300 max-w-md mx-auto leading-relaxed text-center">
                 Join Class 10 candidates preparing one chapter at a time. Free forever. No ads. Just genuine progress.
               </p>
               <div className="pt-3 flex flex-col sm:flex-row items-center justify-center gap-3 w-full sm:w-auto">

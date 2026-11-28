@@ -7,7 +7,7 @@ import { useAuth } from "@/context/AuthContext";
 import { getFirebaseAuthErrorMessage } from "@/lib/firebase/auth";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import { AlertCircle, ArrowRight, ShieldCheck, CheckCircle2, FileDown, Sparkles, Eye, EyeOff } from "lucide-react";
+import { AlertCircle, ArrowRight, ShieldCheck, CheckCircle2, FileDown, Eye, EyeOff } from "lucide-react";
 import { Logo } from "@/components/ui/Logo";
 
 function LoginForm() {
@@ -56,14 +56,6 @@ function LoginForm() {
 
   return (
     <div className="w-full max-w-md">
-      {/* Top Reassurance Badge */}
-      <div className="flex items-center justify-center mb-6">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-xs font-bold text-blue-700 shadow-sm">
-          <Sparkles className="h-3.5 w-3.5 text-blue-600" />
-          <span>CBSE Class 10 Candidate Portal • 100% Free</span>
-        </div>
-      </div>
-
       {/* Brand & Title */}
       <div className="text-center mb-8">
         <Link href="/" className="inline-block hover:opacity-90 transition-opacity">

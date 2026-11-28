@@ -14,7 +14,6 @@ import { getDaysRemaining } from "@/lib/utils";
 import {
   Award,
   Calendar,
-  Sparkles,
   BookOpen,
   Filter,
   Eye,
@@ -161,7 +160,7 @@ export default function BoardSprintPage() {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 relative z-10">
           <div className="space-y-2.5">
             <div className="inline-flex items-center gap-2 rounded-full bg-white/20 px-3.5 py-1 text-xs font-bold text-white backdrop-blur-md">
-              <Sparkles className="h-3.5 w-3.5 text-[#FBBF24]" /> CBSE Class 10 • Session 2026–2027 Sprint
+              CBSE Class 10 • Session 2026–2027 Sprint
             </div>
             <h1 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight">
               Official Board Papers, Notes & NCERT24 Materials

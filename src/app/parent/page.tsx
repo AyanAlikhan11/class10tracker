@@ -12,7 +12,6 @@ import {
   ShieldCheck,
   AlertTriangle,
   Award,
-  Sparkles,
 } from "lucide-react";
 
 export default function ParentDashboardPage() {
@@ -44,7 +43,7 @@ export default function ParentDashboardPage() {
       {/* Weekly Digest Highlight */}
       <Card className="p-6 bg-gradient-to-r from-white to-[#F8FAFC] border-l-4 border-l-[#3978E8]">
         <div className="flex items-center gap-2 mb-2 text-xs font-bold uppercase tracking-wider text-[#3978E8]">
-          <Sparkles className="h-4 w-4" /> Weekly Preparation Digest (Past 7 Days)
+          Weekly Preparation Digest (Past 7 Days)
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 mt-4">
           <div className="rounded-xl border border-[#E2E8F0] bg-white p-3.5">

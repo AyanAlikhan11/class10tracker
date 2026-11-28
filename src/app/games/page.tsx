@@ -14,7 +14,7 @@ import {
   Flame,
   CheckCircle2,
   XCircle,
-  Sparkles,
+  Lightbulb,
   RotateCcw,
   ArrowRight,
   Play,
@@ -338,7 +338,7 @@ export default function BrainSprintGamePage() {
                 <span>{QUESTION_SECONDS} seconds per question. Time out and the round moves on.</span>
               </div>
               <div className="flex items-start gap-2.5">
-                <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-violet-600" />
+                <Lightbulb className="mt-0.5 h-4 w-4 shrink-0 text-violet-600" />
                 <span>Read the explanation after every answer — that is where the real learning happens.</span>
               </div>
             </div>

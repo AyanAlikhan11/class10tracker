@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { X, Play, ExternalLink, Sparkles, Clock, CheckCircle2, Tv, AlertCircle } from "lucide-react";
+import { X, Play, ExternalLink, Clock, CheckCircle2, Tv, AlertCircle } from "lucide-react";
 import { Chapter, ChapterVideoLesson } from "@/types";
 
 interface VideoPlayerModalProps {
